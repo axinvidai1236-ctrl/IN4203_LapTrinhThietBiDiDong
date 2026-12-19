@@ -1,4 +1,3 @@
-
 export const colors = {
   bg: '#f5f5f7',
   card: '#ffffff',

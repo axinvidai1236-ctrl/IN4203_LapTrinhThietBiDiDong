@@ -11,7 +11,6 @@ interface CafeCardProps {
   style?: StyleProp<ViewStyle>;
 }
 
-// Now the whole card is pressable (opens the detail screen)
 export default function CafeCard({ cafe, liked, onToggleLike, onPress, style }: CafeCardProps) {
   return (
     <Pressable onPress={onPress} style={[styles.card, style]}>

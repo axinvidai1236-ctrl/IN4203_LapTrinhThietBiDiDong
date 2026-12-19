@@ -13,6 +13,10 @@ export interface Cafe {
   ratingCounts: number[];
 }
 
+export interface CafeWithDistance extends Cafe {
+  km?: number | null;
+}
+
 export type RootStackParamList = {
   Home: undefined;
   Detail: { cafe: Cafe };
@@ -20,6 +24,7 @@ export type RootStackParamList = {
 
 export type TabParamList = {
   Explore: NavigatorScreenParams<RootStackParamList>;
+  Map: undefined;
   Favorites: undefined;
   Profile: undefined;
 };
